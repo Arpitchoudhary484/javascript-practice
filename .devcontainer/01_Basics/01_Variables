@@ -1,0 +1,30 @@
+// var name = "Arpit";
+// const email = "arpit@gmail.com";
+// let password = "123";
+
+// var name = "Arpit"
+// name = "Ashish"
+// console.log(name);
+
+// let password = "123";
+// password = "111"
+// console.log(password)
+// console.log(name)
+// let name = "Ankit"
+
+
+// console.log(age)
+// const age = "21";
+
+
+// console.log(password)
+// var password = "123"
+
+// const password;
+// console.log(password)
+
+// const name = "Arpit";
+// const age = "21";
+// const city = "jaipur";
+
+// console.table({name,age,city})
