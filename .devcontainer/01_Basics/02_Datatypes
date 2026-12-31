@@ -1,0 +1,139 @@
+// let a = 10;
+// let b = "10";
+
+// console.log(typeof a);
+// console.log(typeof b);
+// console.log(a == b);
+// console.log(a === b);
+
+
+// let a = null;
+// let b;
+
+// console.log(typeof a);
+// console.log(typeof b);
+// console.log(a == b);
+// console.log(a === b);
+
+
+// let a = "Hello";
+// let b = 10;
+
+// console.log(a + b);
+// console.log(a - b);
+// console.log(typeof (a + b));
+
+
+// let a = NaN;
+
+// console.log(typeof a);
+// console.log(a == NaN);
+// console.log(a === NaN);
+// console.log(Number.isNaN(a));
+
+
+// let a = true;
+// let b = false;
+
+// console.log(a + b);
+// console.log(a + 10);
+// console.log(b + 10);
+// console.log(typeof (a + b));
+
+
+// let a = "5";
+// let b = 2;
+
+// console.log(a * b);
+// console.log(a / b);
+// console.log(a - b);
+// console.log(a + b);
+
+
+// let a = [1, 2, 3];
+// let b = "1,2,3";
+
+// console.log(a == b);
+// console.log(a === b);
+// console.log(typeof a);
+// console.log(Array.isArray(a));
+
+
+// let a = 0;
+// let b = "0";
+// let c = false;
+
+// console.log(a == b);
+// console.log(b == c);
+// console.log(a === c);
+// console.log(a == c);
+
+// let a = "Hello";
+// let b = new String("Hello");
+
+// console.log(typeof a);
+// console.log(typeof b);
+// console.log(a == b);
+// console.log(a === b);
+
+
+// let a = 10;
+// let b = "20";
+// let c = true;
+
+// console.log(a + b + c);
+// console.log(a + c + b);
+// console.log(b + c + a);
+
+
+// console.log([] == false);
+// console.log([] == 0);
+// console.log("" == 0);
+// console.log([] === false);
+
+
+// let a = {};
+// let b = {};
+
+// console.log(a == b);
+// console.log(a === b);
+
+// let c = a;
+
+// console.log(a === c);
+
+
+
+// let a = [1, 2];
+// let b = [1, 2];
+
+// console.log(a == b);
+
+// let c = a;
+
+// c.push(3);
+
+// console.log(a);
+// console.log(c);
+// console.log(a === c);
+
+
+// let a = 10;
+// let b = "10";
+// let c = null;
+// let d = undefined;
+
+// console.log(a + b);
+// console.log(a - b);
+// console.log(c + 10);
+// console.log(d + 10);
+// console.log(c == d);
+
+
+console.log(typeof typeof 100);
+console.log(typeof null);
+console.log(typeof []);
+console.log(typeof {});
+console.log(typeof (() => {}));
+console.log(typeof 10n);
+console.log(typeof Symbol("id"));
